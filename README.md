@@ -1,3 +1,5 @@
+
+
 # [tip.md](https://tip.md) x402 + CDP MCP Server
 
 > **🏆 Hackathon Entry**: Transform any AI agent into a payment-enabled tipping agent using x402 payment collection with CDP automatic disbursement.
@@ -116,7 +118,7 @@ npm install -g supergateway
         "-y",
         "supergateway",
         "--httpStream",
-        "http://localhost:3000/mcp",
+        "http://localhost:5003/mcp",
         "--outputTransport",
         "stdio"
       ]
@@ -135,7 +137,7 @@ NODE_ENV=demo npm start
 ### Other MCP Clients
 
 For clients supporting HTTP-stream transport:
-- **Endpoint**: `http://localhost:3000/mcp` (when running locally)
+- **Endpoint**: `http://localhost:5003/mcp` (when running locally)
 - **Transport**: HTTP-stream
 - **Environment**: Set `NODE_ENV=demo` for simulation mode
 
